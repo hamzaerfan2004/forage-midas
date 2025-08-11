@@ -38,7 +38,7 @@ public class KafkaTransactionListener {
                 userRepository.save(sender);
                 userRepository.save(recipient);
 
-                TransactionRecord record = new TransactionRecord(sender, recipient, amount, cd LocalDateTime.now());
+                TransactionRecord record = new TransactionRecord(sender, recipient, amount, LocalDateTime.now());
                 transactionRecordRepository.save(record);
 
                 System.out.println("✅ Transaction completed: " + transaction);
